@@ -1,0 +1,161 @@
+
+
+.container{
+    margin: 0;
+    padding: 0;
+
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+
+
+}
+
+
+
+
+
+.main{
+    background-color: rgb(255, 255, 255);
+    height: 100vh;
+    
+    
+
+}
+
+
+.quadrante{
+    display: flex;
+    background-color: white;
+    width: 60%;
+    height: 90%;
+    flex-direction: row;
+    margin-left: auto;
+    margin-right: auto;
+    border-left: 3px solid rgb(173, 173, 173);
+    border-right: 3px solid rgb(173, 173, 173);
+   
+    
+    
+
+}
+
+
+.q1{
+    background-color: rgb(255, 255, 255);
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+.sup_q1{
+    background-color: rgb(255, 255, 255);
+    height: 70%;
+    
+    padding: 150px 10px 0px 160px;  /*esta gerando uma diferenca entre as divs*/
+    align-items: center;
+    
+}
+
+
+
+
+.caixa{
+    width: 300px;
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+
+
+
+.inf_q1{
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    height: 30%;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+
+.q2{
+    background-color: rgb(58, 58, 58);
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    
+}
+
+
+
+.sup_q2{
+    background-color: #e2cfa4;
+    height: 90%;
+    
+}
+
+
+.menu{
+    padding: 20px 0px 0px 20px;
+}
+
+
+
+.inf_q2{
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    height: 30%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.footer{
+    background-color: rgb(255, 255, 255);
+    height: 40px;
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+
+
+.esq{
+    background-color: rgb(255, 255, 255);
+    width: 10%;
+    border-left: 2px solid gray;
+    padding-left: 10px;
+    border-top: 10px solid #e2cfa4;
+}
+
+.dir{
+    background-color: rgb(255, 255, 255);
+    width: 10%;
+    border-right: 2px solid gray;
+    padding-right: 10px;
+    border-top: 10px solid #e2cfa4;
+}
+
+
+.barra_inferior{
+    background-color: rgb(255, 255, 255);
+    width: 40%;
+    height: 50px;
+    border-top: 10px solid #e2cfa4;
+
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
