@@ -29,7 +29,7 @@
     display: flex;
     background-color: white;
     width: 60%;
-    height: 90%;
+    height: 80%;
     flex-direction: row;
     margin-left: auto;
     margin-right: auto;
@@ -158,4 +158,42 @@
     display: flex;
     align-content: center;
     justify-content: center;
+}
+
+
+
+
+a:link {
+  text-decoration: none; 
+  color: #501d00;
+}
+
+/* Links Visitados */
+a:visited {
+  text-decoration: none; 
+  color: #6c757d; 
+}
+
+/* Quando o mouse passa por cima */
+a:hover {
+  text-decoration: underline; 
+  color: #ffffff; 
+  text-decoration: none;
+}
+
+/* No momento do clique */
+a:active {
+  text-decoration: none;
+  color: #000000; 
+}
+
+
+
+
+.outras_paginas{
+    background-color: #e2cfa4;
+    height: 90%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    
 }
